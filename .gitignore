@@ -1,0 +1,8 @@
+# compiled server binary
+server
+
+# downloaded test copy
+copy.txt
+
+# Office lock files
+~$*
